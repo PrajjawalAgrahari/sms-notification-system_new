@@ -1,0 +1,9 @@
+docker compose up -d 
+docker ps
+
+mvn clean install
+mvn spring-boot:run
+
+go build -o sms-store
+./sms-store
+
